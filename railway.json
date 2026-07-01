@@ -1,0 +1,6 @@
+{
+  "deploy": {
+    "startCommand": "node src/bot.js",
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
